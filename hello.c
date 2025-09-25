@@ -2,6 +2,7 @@
 
 int main()
 {
-	cout 
+	cout<<"Hello KCCI"<<endl;
+	cout<<"Hello Intel"<<endl;	
 
 }
